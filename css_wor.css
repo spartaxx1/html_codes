@@ -1,0 +1,37 @@
+body{
+padding-top: 50px;
+}
+.card {
+    width: 60%;             
+    margin: auto;         
+    padding: 20px;              
+    background-color: #f0f0f0;  
+    border-radius: 10px;
+    text-align: center;
+}
+#student-name {
+    font-size: 28px;
+}
+p {
+    font-size: 16px;
+    color: black;            
+}
+.card p {
+    margin: 10px 0;
+}
+.details {
+    background-color: rgb(82, 164, 191);
+    padding: 10px;
+    margin-top: 15px;
+}
+.contact{
+    background-color: rgb(26, 45, 59);
+    color: white;
+    margin: 10px;
+    padding: 10px;
+    border-radius: 10px;
+}
+.contact:hover{
+    background-color: aliceblue;
+    color: black;
+}

@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h2>Student Orientation Registration Form</h2>
+<form>
+    <fieldset>
+        <legend>Student Information</legend>
+        <label for="name">Full Name:</label><br>
+        <input type="text" id="name" placeholder="Enter your full name" required><br><br>
+        <label for="matric">Matric Number:</label><br>
+        <input type="text" id="matric" placeholder="Enter your matric number" required><br><br>
+        <label for="email">Email:</label><br>
+        <input type="email" id="email" placeholder="Enter your email" required><br><br>
+        <label for="age">Age:</label><br>
+        <input type="number" id="age" placeholder="Enter your age" required><br><br>
+        <label for="dob">Date of Birth:</label><br>
+        <input type="date" id="dob" required><br><br>
+        <label>Gender:</label><br>
+        <input type="radio" name="gender" value="male"> Male<br>
+        <input type="radio" name="gender" value="female"> Female<br><br>
+        <label for="faculty">Faculty:</label><br>
+        <select id="faculty" required>
+            <option value="">Select Faculty</option>
+            <option>Science</option>
+            <option>Engineering</option>
+            <option>Arts</option>
+            <option>Management Sciences</option>
+            <option>Education</option>
+        </select><br><br>
+    </fieldset>
+    <fieldset>
+        <legend>Registration Details</legend>
+        <label>Documents Submitted:</label><br>
+        <input type="checkbox"> Admission Letter<br>
+        <input type="checkbox"> Birth Certificate<br>
+        <input type="checkbox"> WAEC Result<br><br>
+        <label for="file">Upload Passport / Document:</label><br>
+        <input type="file" id="file" required><br><br>
+        <label for="comments">Additional Comments:</label><br>
+        <textarea id="comments" rows="4" placeholder="Enter any comments or questions..."></textarea><br><br>
+    </fieldset>
+    <input type="submit" value="Submit">
+    <input type="reset" value="Reset">
+</form>
+<!-- Yahaya Sadiq Achile 25/SEN/13661 -->
+</body>
+</html>
